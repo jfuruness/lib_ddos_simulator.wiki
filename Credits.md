@@ -1,4 +1,4 @@
-[home](https://github.com/jfuruness/lib_ddos_simulator/wiki)
+[Home](https://github.com/jfuruness/lib_ddos_simulator/wiki)
 
 Many thanks to Anna Gorbenko for helping code the managers with me as well as other parts of this library, as well as lots of DDOS theory
 
