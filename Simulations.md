@@ -2,10 +2,10 @@
 
 # Table of Contents
 * [Simulation Setup](#Simulation-Setup)
-* [Managers](https://github.com/jfuruness/lib_ddos_simulator/wiki/Managers)
-* [Grapher](https://github.com/jfuruness/lib_ddos_simulator/wiki/Grapher)
 * [Combination Grapher](https://github.com/jfuruness/lib_ddos_simulator/wiki/Combination-Grapher)
 * [Animater](https://github.com/jfuruness/lib_ddos_simulator/wiki/Animater)
+* [Grapher](https://github.com/jfuruness/lib_ddos_simulator/wiki/Grapher)
+* [Managers](https://github.com/jfuruness/lib_ddos_simulator/wiki/Managers)
 
 # Simulation Setup
 * [Home](https://github.com/jfuruness/lib_ddos_simulator/wiki)
