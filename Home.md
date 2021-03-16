@@ -10,6 +10,5 @@ This package contains functionality to simulate, graph, and animate various atta
 * [History](https://github.com/jfuruness/lib_ddos_simulator/wiki/History)
 * [Credits](https://github.com/jfuruness/lib_ddos_simulator/wiki/Credits)
 * [License](https://github.com/jfuruness/lib_ddos_simulator/blob/master/LICENSE)
-* [New Hires](https://github.com/jfuruness/lib_ddos_simulator/wiki/New-Hires)
 * [Todo and Possible Future Improvements](https://github.com/jfuruness/lib_ddos_simulator/wiki/TODO-Possible-Future-Improvements)
 * [FAQ](https://github.com/jfuruness/lib_ddos_simulator/wiki/FAQ)
