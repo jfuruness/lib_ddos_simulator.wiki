@@ -1,0 +1,30 @@
+[home](https://github.com/jfuruness/lib_ddos_simulator/wiki)
+
+# System Requirements
+* Linux (possibly works on others, but untested)
+* The more cores, the faster certain aspects will run
+
+# Dependencies
+You need pip.
+```sudo apt-get install python3-pip```
+If you want to run animations, you need ffmpeg
+```sudo apt-get install ffmpeg```
+
+# Install
+```pip3 install lib_ddos_simulator```
+
+# Install for development
+```
+git clone https://github.com/jfuruness/lib_ddos_simulator.git
+cd lib_ddos_simulator
+python3 setup.py develop
+```
+
+# To test from a pip install
+```
+# I know this is wrong, I figured out how to fix it, but it works so whatevs
+pip3 install wheel
+pip3 install lib_ddos_simulator
+pip3 uninstall lib_ddos_simulator
+pip3 install lib_ddos_simulator --install-option test
+```
