@@ -1,4 +1,4 @@
-[home](https://github.com/jfuruness/lib_ddos_simulator/wiki)
+[Home](https://github.com/jfuruness/lib_ddos_simulator/wiki)
    * 0.1.0
      * Huge refactor of the animater
      * Lots of docs written
