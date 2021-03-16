@@ -1,4 +1,4 @@
-[home](https://github.com/jfuruness/lib_ddos_simulator/wiki)
+[Home](https://github.com/jfuruness/lib_ddos_simulator/wiki)
 
 # System Requirements
 * Linux (possibly works on others, but untested)
