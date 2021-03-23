@@ -4,6 +4,9 @@ This package contains functionality to simulate, graph, and animate various atta
 
 *disclaimer: This is not a stable release. There needs to be stricter unit testing. This package is being passed on to Anna Gorbenko for that purpose as I am no longer maintaining it. Reach her at her uconn email if needed.*
 
+Here is a cool animation, one of the many managers/algorithms this package can run:
+<iframe width="560" height="315" src="https://www.youtube.com/embed/J0TexyxPCog" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 * Simulations
     * [Simulation Setup](https://github.com/jfuruness/lib_ddos_simulator/wiki/Simulation-Setup)
     * [Combination Grapher](https://github.com/jfuruness/lib_ddos_simulator/wiki/Combination-Grapher)
