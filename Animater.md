@@ -58,7 +58,6 @@ attacker_cls = Basic_Attacker
 sim = DDOS_Simulator(num_users,
                      num_attackers,
                      num_buckets,
-                     threshold,
                      manager_child_classes,
                      stream_level=stream_level,
                      graph_dir=graph_dir,
