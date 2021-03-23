@@ -24,7 +24,7 @@ lib_ddos_simulator --debug
 | save           | False    | Stores graphs or shows them |
 | high_res       | False    | Uses higher resolution (slower) |
 | graph_dir      | "/tmp/lib_ddos_simulator" | graph_dir |
-| trials         | 50       | Number of trials to run |
+| trials         | 2       | Number of trials to run |
 
 #### From a script:
 
@@ -47,5 +47,5 @@ grapher.run(managers=Sieve_Manager_Base.runnable_managers,
             attackers=Attacker.runnable_attackers,
             num_buckets=10,
             users_per_bucket=100,
-            num_rounds=10
-            trials=50)
+            num_rounds=10,
+            trials=2)
