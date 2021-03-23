@@ -1,0 +1,1 @@
+Leaving this page for undergrads to write, since I am not actually on this project. See our paper (once published) for what the various managers do.
