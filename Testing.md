@@ -1,6 +1,6 @@
 [Home](https://github.com/jfuruness/lib_ddos_simulator/wiki)
 
-* Disclaimer: This is not a stable release because more unit tests need to be written and checked *
+*Disclaimer: This is not a stable release because more unit tests need to be written and checked. Future developers will add to these unit tests*
 
 # Testing during development
 ```
