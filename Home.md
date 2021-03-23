@@ -1,5 +1,4 @@
 # lib\_ddos\_simulator
-*Disclaimer: This is unfortunately, not a stable release. There is a lot of work to be done, particularly in the area of unit testing. Further features for dynamic sims and an api need to be rewritten. I am no longer developing this package. That being said, if you email me at jfuruness@gmail.com, I can try to help you out.*
 
 This package contains functionality to simulate, graph, and animate various attack/defense scenarios for DDOS attacks. It is also easily extendable to allow for easy testing of defense techniques. The purpose of this library is to determine which DDOS defense techniques from published literature work the best in practice.
 
