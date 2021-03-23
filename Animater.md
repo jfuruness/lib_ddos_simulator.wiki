@@ -12,7 +12,7 @@ lib_ddos_simulator --animate
 ```
 with some additional parameters:
 ```bash
-lib_ddos_simulator --num_users 9 --num_attackers 1 --num_buckets 3 --debug --save --high_res
+lib_ddos_simulator --num_users 9 --num_attackers 1 --num_buckets 3 --debug --save --high_res --animate
 ```
 
 #### Optional command line parameters:
