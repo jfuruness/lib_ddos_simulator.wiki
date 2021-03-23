@@ -32,7 +32,6 @@ lib_ddos_simulator --debug
 > These are all the possible parameters to supply
 
 ```python
-import logging
 from lib_ddos_simulator import Combination_Grapher, Sieve_Manager_Base, Attacker
 
 # stream_level and graph_path defaults, can be omitted
