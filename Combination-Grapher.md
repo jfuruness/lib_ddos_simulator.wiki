@@ -45,6 +45,6 @@ grapher = Combination_Grapher(debug=False,
 grapher.run(managers=Sieve_Manager_Base.runnable_managers,
             attackers=Attacker.runnable_attackers,
             num_buckets=10,
-            users_per_bucket=100,
+            users_per_bucket=20,
             num_rounds=10,
             trials=2)
