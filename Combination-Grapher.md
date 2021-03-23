@@ -45,15 +45,7 @@ grapher = Combination_Grapher(stream_level=logging.INFO,
 # For the full list of managers that is run by default, see Managers section
 grapher.run(managers=Sieve_Manager_Base.runnable_managers,
             attackers=Attacker.runnable_attackers,
-            num_buckets_list=[10],
-            users_per_bucket_list=[10 ** i for i in range(1,3)],
-            num_rounds_list=[10 ** i for i in range(1,3)],
+            num_buckets=10,
+            users_per_bucket=100,
+            num_rounds=10
             trials=50)
-
-# NOTE: If you are confused by these lists, what gets graphed is essentially:
-# for num_buckets in num_buckets_list:
-#     for users_per_bucket in users_per_bucket_list:
-#         for num_rounds in num_rounds_list:
-#             for attacker in attackers:
-#                  generate_graph(managers, trials)
-```
