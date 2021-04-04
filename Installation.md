@@ -9,6 +9,7 @@ You need pip.
 ```sudo apt-get install -y python3-pip```
 If you want to run animations, you need ffmpeg
 ```sudo apt-get install -y ffmpeg```
+
 ```sudo apt-get install -y python3-tk```
 
 # Install
