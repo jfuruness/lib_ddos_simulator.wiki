@@ -15,6 +15,8 @@ If you want to run animations, you need ffmpeg
 
 ```sudo apt-get install -y python3-tk```
 
+```sudo apt-get install libjpeg-dev zlib1g-dev```
+
 # Install
 ```pip3 install lib_ddos_simulator```
 
