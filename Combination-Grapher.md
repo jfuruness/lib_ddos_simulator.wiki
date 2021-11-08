@@ -44,6 +44,7 @@ grapher = Combination_Grapher(debug=False,
 # For the full list of managers that is run by default, see Managers section
 grapher.run(managers=Sieve_Manager_Base.runnable_managers,
             attackers=Attacker.runnable_attackers,
+            percent_attackers_list=[x / 100 for x in range(1, 92, 5)],
             num_buckets=10,
             users_per_bucket=20,
             num_rounds=10,
