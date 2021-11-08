@@ -38,7 +38,7 @@ from lib_ddos_simulator import Combination_Grapher, Sieve_Manager_Base, Attacker
 grapher = Combination_Grapher(debug=False,
                               graph_dir="/tmp/lib_ddos_simulator",
                               tikz=False,
-                              save=False,
+                              save=True,
                               high_res=False)
 
 # For the full list of managers that is run by default, see Managers section
