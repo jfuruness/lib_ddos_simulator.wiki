@@ -42,10 +42,16 @@ grapher = Combination_Grapher(debug=False,
                               high_res=False)
 
 # For the full list of managers that is run by default, see Managers section
-grapher.run(managers=Sieve_Manager_Base.runnable_managers,
+grapher.run(managers=Sieve_Manager_Base.runnable_managers,  # List of runnable managers
+            # List of runnable attackers
             attackers=Attacker.runnable_attackers,
+            # List of percentages to run
             percent_attackers_list=[x / 100 for x in range(1, 92, 5)],
+            # Number of buckets to start the simulations off
             num_buckets=10,
+            # Number of users in each bucket to start
             users_per_bucket=20,
+            # Number of rounds per trial
             num_rounds=10,
+            # Number of trials. NEVER LESS THAN 2 - you need two to calculate stddev
             trials=2)
