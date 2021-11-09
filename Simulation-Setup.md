@@ -8,8 +8,10 @@ The simulation works like the following. You choose an attacker, which will have
 2. Users and attackers are shuffled together
 3. Managers are initialized with the same starting configuration of users
 4. Each round:
+
     a. Buckets are attacked
     b. The grapher and animater captures the data
     c. The manager detects attackers and shuffles (according to that manager's algorithm)
     d. All buckets are reset to "not attacked"
-8. The grapher or animater represents the data
+
+5. The grapher or animater represents the data
