@@ -56,7 +56,7 @@ sim = DDOS_Simulator(num_users,
                      manager_child_classes,
                      graph_dir=graph_dir,
                      attacker_cls=attacker_cls,
-                     save=False,
+                     save=True,
                      high_res=False)
 # Num rounds can be changed as needed
 num_rounds = 10
