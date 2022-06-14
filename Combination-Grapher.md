@@ -35,7 +35,7 @@ lib_ddos_simulator --debug
 from lib_ddos_simulator import Combination_Grapher, Sieve_Manager_Base, Attacker
 
 # stream_level and graph_path defaults, can be omitted
-grapher = Combination_Grapher(debug=False,
+grapher = Combination_Grapher(debug=True,
                               graph_dir="/tmp/lib_ddos_simulator",
                               tikz=False,
                               save=True,
