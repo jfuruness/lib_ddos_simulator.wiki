@@ -4,6 +4,8 @@
 * [lib\_ddos\_simulator](#lib_ddos_simulator)
 * [Usage](#usage)
 
+NOTE: FOR RUNNING IN PYTHON ENVIRONMENT ON AHLOCAL1 USE source env/bin/activate
+
 This way of running the simulator will chart (for each scenario) the utility over all the rounds, and will chart all managers on one plot. The X axis will be percentage of users that are attackers.
 
 Note, higher utility = better manager
