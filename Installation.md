@@ -26,7 +26,7 @@ python3 -m venv env
 source env/bin/activate
 git clone https://github.com/jfuruness/lib_ddos_simulator.git
 cd lib_ddos_simulator
-python3 setup.py develop
+pip3 install -e .
 ```
 
 # To test from a pip install
