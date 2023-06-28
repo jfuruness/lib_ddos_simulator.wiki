@@ -41,26 +41,35 @@ A note on these parameters:
 > These are all the possible parameters to supply
 
 ```python
+from pathlib import Path
+
 from lib_ddos_simulator import DDOS_Simulator, Protag_Manager_Merge, Basic_Attacker
+
+# Parameters to change for the animations
+############################################################
 num_users = 10
 num_attackers = 1
 num_buckets = 5
+num_rounds = 10
 # All the managers to run. See manager section for a list
 manager_child_classes = [Protag_Manager_Merge]
-# The following options are the defaults, you can omit
-# these or change them if you wish
-graph_dir = "/tmp/lib_ddos_simulator"
 # The type of attacker. See attacker section for a list
 attacker_cls = Basic_Attacker
-sim = DDOS_Simulator(num_users,
-                     num_attackers,
-                     num_buckets,
-                     manager_child_classes,
-                     graph_dir=graph_dir,
-                     attacker_cls=attacker_cls,
-                     save=True,
-                     high_res=False)
-# Num rounds can be changed as needed
-num_rounds = 10
+############################################################
+
+# Not necessary to change below this line for typical use
+
+sim = DDOS_Simulator(
+    # Options to change above
+    num_users=num_users,
+    num_attackers=num_attackers,
+    num_buckets=num_buckets,
+    Manager_Child_Classes=manager_child_classes,
+    attacker_cls=attacker_cls,
+    # Not necessary to change for animations
+    graph_dir=str(Path("~/Desktop/ddos_anim").expanduser()),
+    save=True,
+    high_res=False
+)
 sim.run(num_rounds, animate=True, graph_trials=False)
 ```
