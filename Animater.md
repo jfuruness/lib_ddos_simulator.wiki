@@ -6,7 +6,7 @@ This way of running the simulator will animate the simulations
 
 ***WARNING***: Don't crash your computer by rendering a simulation that is too heavy. Only show simulations that are small. Only save simulations low resolution (that should also be small).
 
-Note also that animations actually run faster in python than they do in pypy, likely something to do with numpy or matplotlib.
+Note also that animations actually run about 1.5x faster in python than they do in pypy, likely something to do with numpy or matplotlib.
 
 #### From the command line:
 ```bash
