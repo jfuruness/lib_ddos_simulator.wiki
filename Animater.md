@@ -6,6 +6,8 @@ This way of running the simulator will animate the simulations
 
 ***WARNING***: Don't crash your computer by rendering a simulation that is too heavy. Only show simulations that are small. Only save simulations low resolution (that should also be small).
 
+***NOTE***: Due to some last minute changes around pypy, the animations are no longer compatable with pypy3. To run them, you must export to your environment PYPY3=False. There is a lot that needs fixing with this repo, that is one of them.
+
 #### From the command line:
 ```bash
 lib_ddos_simulator --animate
